@@ -1,0 +1,17 @@
+# Visual Studio Cache
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build Results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Oo]bj/
+*.pdb
+*.idb
+
+# Your specific cache folders
+Ghost Mi.*/
