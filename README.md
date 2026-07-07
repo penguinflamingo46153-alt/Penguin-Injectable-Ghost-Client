@@ -1,6 +1,5 @@
 # 🐧 Penguin Client Base - C++ JNI Injectable (Minecraft 1.8.x)
 
-[اسحب صورتك الجميلة لقائمة الكلاينت من جهازك وأفلتها هنا]
 
 **Disclaimer & Purpose:** 
 This project is strictly an **educational framework and open-source base**. It is designed to demonstrate C++ to JVM interoperability, memory hooking, and OpenGL rendering overlays. 
