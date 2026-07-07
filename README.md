@@ -11,7 +11,8 @@ This document explains how a C++ DLL can interface with a running Java Virtual M
 ### Prerequisites & Tooling
 1. **A C++ compiler** targeting x64/x86 Windows (MSVC) producing a DLL.
 2. **A method to inject the DLL** into the target Java process.
-3. **The Java Native Interface (JNI) headers** (`jni.h`, `jni_md.h`) from a JDK matching the target JVM version.
+3. **The Java Native Interface (JNI) headers** (`jni.h`, `jni_md.h`) from a JDK matching the target JVM version (source code has jdk1.8.0_481 download : https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html this for 1.8.9 minecraft)
+
 4. **MinHook** to intercept Win32/OpenGL functions at runtime.
 5. **Dear ImGui** (OpenGL2 + Win32 backend) for drawing overlay windows.
 6. **MCP (Mod Coder Pack) mappings** to translate obfuscated game functions/fields to human-readable names.
