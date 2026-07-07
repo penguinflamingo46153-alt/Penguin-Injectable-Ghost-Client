@@ -6,6 +6,7 @@ This project is strictly an **educational framework and open-source base**. It i
 **This is NOT a fully finished malicious cheat.** It is a foundation meant for developers and reverse-engineering enthusiasts to learn from, build upon, and add their own modules. Feel free to fork it, study it, and extend it!
 
 ---
+<img width="1796" height="876" alt="image" src="https://github.com/user-attachments/assets/3592df1d-cb42-4a6a-9777-c3d0a30fb1ae" />
 
 ## ✨ Features Breakdown (Educational Implementations)
 The current source includes basic logic to demonstrate how to manipulate the JVM safely and bypass basic server-side checks.
