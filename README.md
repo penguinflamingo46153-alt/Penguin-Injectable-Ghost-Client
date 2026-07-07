@@ -1,4 +1,4 @@
-# 🐧 Penguin Client Base - C++ JNI Injectable (Minecraft 1.8.x)
+# 🐧 Penguin Client Base - C++ JNI Injectable (Minecraft 1.8.9)
 
 
 **Disclaimer & Purpose:** 
